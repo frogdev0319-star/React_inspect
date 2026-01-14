@@ -1,0 +1,225 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 24px;
+  position: relative;
+  overflow: hidden;
+}
+
+.page::before,
+.page::after {
+  content: '';
+  position: absolute;
+  width: 360px;
+  height: 360px;
+  background: radial-gradient(circle at top, #ffd9a8, transparent 70%);
+  opacity: 0.7;
+  z-index: 0;
+}
+
+.page::before {
+  top: -120px;
+  right: -120px;
+}
+
+.page::after {
+  bottom: -140px;
+  left: -80px;
+  background: radial-gradient(circle at bottom, #f6a6ff, transparent 70%);
+}
+
+.login-shell {
+  width: min(1040px, 100%);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 32px;
+  position: relative;
+  z-index: 1;
+}
+
+.login-brand {
+  padding: 28px 8px;
+  color: #1f1b2e;
+}
+
+.brand-eyebrow {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: #ff8f2c;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.login-brand h1 {
+  font-size: clamp(2rem, 1.5rem + 2vw, 3rem);
+  margin: 0 0 16px;
+}
+
+.brand-copy {
+  margin: 0 0 24px;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #514b63;
+}
+
+.brand-note {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.9rem;
+  color: #6b637c;
+}
+
+.login-card {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 24px 60px rgba(20, 16, 45, 0.14);
+  padding: 32px;
+}
+
+.card-header h2 {
+  margin: 0 0 8px;
+  font-size: 1.5rem;
+  color: #1f1b2e;
+}
+
+.card-header p {
+  margin: 0 0 24px;
+  color: #6b637c;
+}
+
+.login-form .el-form-item__label {
+  font-weight: 600;
+  color: #1f1b2e;
+}
+
+.login-options {
+  margin: 4px 0 20px;
+}
+
+.login-submit {
+  width: 100%;
+}
+
+.report-page {
+  padding: 0;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0;
+  gap: 16px;
+  flex-wrap: wrap;
+  background: #1677ff;
+  padding: 18px 32px;
+  color: #ffffff;
+}
+
+.page-header h1 {
+  margin: 0 0 6px;
+  font-size: 1.6rem;
+  color: inherit;
+}
+
+.page-header p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.page-header-action {
+  display: flex;
+  gap: 12px;
+}
+
+.page-header .ant-btn-primary {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: #1677ff;
+}
+
+.page-header .ant-btn-primary:hover {
+  background: rgba(255, 255, 255, 0.92);
+  border-color: rgba(255, 255, 255, 0.92);
+  color: #1677ff;
+}
+
+.page-body {
+  padding: 32px;
+}
+
+.table-actions {
+  display: flex;
+  gap: 4px;
+}
+
+.dashboard-layout {
+  min-height: 100vh;
+  background: #f6f4ef;
+}
+
+.dashboard-sider {
+  background: #ffffff;
+  border-right: 1px solid #efe8e0;
+  padding: 24px 16px;
+}
+
+.sider-title {
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-bottom: 16px;
+  color: #1f1b2e;
+}
+
+.collapse-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  color: #6b637c;
+}
+
+.collapse-btn:hover {
+  background: #f8f4ef;
+}
+
+.sider-footer {
+  margin-top: auto;
+  padding-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.dashboard-sider .ant-layout-sider-children {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  gap: 16px;
+}
+
+.sider-user {
+  padding: 12px;
+  background: #f8f4ef;
+  border-radius: 12px;
+}
+
+.sider-name {
+  font-weight: 600;
+}
+
+.sider-role {
+  font-size: 0.85rem;
+  color: #6b637c;
+}
+
+@media (max-width: 720px) {
+  .login-card {
+    padding: 28px;
+  }
+}
